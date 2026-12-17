@@ -2,7 +2,7 @@
 
 # The build stage always runs on the build host's native architecture and
 # cross-compiles with Go, so multi-arch images need no QEMU emulation.
-FROM --platform=$BUILDPLATFORM golang:1.26 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27 AS build
 ARG TARGETOS
 ARG TARGETARCH
 ARG TARGETVARIANT
